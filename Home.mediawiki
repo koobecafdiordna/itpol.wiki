@@ -1,0 +1,2 @@
+Welcome to the itpol wiki!
+<receiver ... android:encryptionAware=”true”>isUserUnlocked/data/misc_ne/data/misc_de/0/data/misc_ce/0
